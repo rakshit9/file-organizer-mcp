@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated demo folder (recreate with: python3 seed_messy.py)
+messy/
+
+# Undo state file lives in home dir, but ignore any local copy
+.file_organizer_undo.json
+
+# OS
+.DS_Store
