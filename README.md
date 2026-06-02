@@ -3,6 +3,8 @@
 Clean up any messy folder in seconds — from your terminal, or by simply asking
 Claude: **"organize my Downloads folder."**
 
+![File Organizer CLI in action](assets/cli-demo.png)
+
 It sorts loose files into neat category folders (Images, Documents, Code,
 Videos…) and gives you a one-command **undo**.
 
